@@ -33,6 +33,8 @@
 
 一套覆盖测试全流程的本地工具，从需求分析一路到性能测试：
 
+> 🧭 统一导航门户：[ai-test-toolkit](https://github.com/i-am-cie/ai-test-toolkit) —— 卡片化汇总下面 6 个工具，附端口与单元测试数。
+
 | 测试阶段 | 项目 | 说明 |
 | --- | --- | --- |
 | 需求分析 | [ai-test-generator](https://github.com/i-am-cie/ai-test-generator) | 从需求/代码生成测试用例，支持 JSON/CSV 导出 |
@@ -48,10 +50,11 @@
 - [ollama-rag-starter](https://github.com/i-am-cie/ollama-rag-starter) - 本地 RAG 文档问答模板，纯 NumPy 实现，无向量库
 - [deslop](https://github.com/i-am-cie/deslop) - 离线去除 AI 腔的文本检查工具，106 条中英文规则
 
-### 🌐 前端与课程项目
+### 🌐 前端、课程与学习笔记
 
 - [my-site](https://github.com/i-am-cie/my-site) - Web 技术课程学习网站（HTML/CSS/JS）
 - [personal-project](https://github.com/i-am-cie/personal-project) - 手写的静态笔记站点
+- [learning-notes](https://github.com/i-am-cie/learning-notes) - 课程与自学笔记（链表、装饰器、SQL 窗口函数等）
 
 ## 📊 学习进度
 
