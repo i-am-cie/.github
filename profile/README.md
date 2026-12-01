@@ -44,6 +44,16 @@
 | UI 自动化 | [e2e-test-generator](https://github.com/i-am-cie/e2e-test-generator) | 生成 Selenium / Playwright 端到端测试脚本 |
 | 性能测试 | [perf-test-assistant](https://github.com/i-am-cie/perf-test-assistant) | 生成 Locust 脚本、测试策略、压测结果分析 |
 
+### 🧱 确定性测试辅助库（纯 Python 标准库，离线可复现）
+
+不依赖大模型，给上面的 AI 工具链补确定性数据、覆盖分析与报告环节：
+
+| 环节 | 项目 | 说明 |
+| --- | --- | --- |
+| 测试数据 | [qa-data-factory](https://github.com/i-am-cie/qa-data-factory) | 手机号/邮箱/身份证/日期校验，种子可复现生成，边界值分析与脱敏 |
+| 覆盖分析 | [qa-coverage-matrix](https://github.com/i-am-cie/qa-coverage-matrix) | 需求-用例覆盖矩阵，识别未覆盖需求、孤立用例与重复用例 |
+| 测试报告 | [qa-report-parser](https://github.com/i-am-cie/qa-report-parser) | 解析 JUnit/pytest XML，统计通过率与失败用例，合并多份报告并输出 Markdown |
+
 ### 🤖 其他本地 AI 项目
 
 - [ollama-agent](https://github.com/i-am-cie/ollama-agent) - 本地 ReAct 命令行代理，可读写文件、搜代码、查 git 状态、跑命令
