@@ -46,7 +46,7 @@
 
 ### 🧱 确定性测试辅助库（纯 Python 标准库，离线可复现）
 
-不依赖大模型，给上面的 AI 工具链补确定性数据、覆盖分析、缺陷台账、断言校验与报告环节：
+不依赖大模型，给上面的 AI 工具链补确定性数据、覆盖分析、缺陷台账、断言校验、配置校验与报告环节：
 
 | 环节 | 项目 | 说明 |
 | --- | --- | --- |
@@ -54,6 +54,7 @@
 | 覆盖分析 | [qa-coverage-matrix](https://github.com/i-am-cie/qa-coverage-matrix) | 需求-用例覆盖矩阵，识别未覆盖需求、孤立用例与重复用例 |
 | 缺陷台账 | [qa-bug-tracker](https://github.com/i-am-cie/qa-bug-tracker) | 缺陷记录与状态机流转，重复缺陷识别，按状态/级别/负责人聚合，输出 Markdown 报告 |
 | 断言辅助 | [qa-assertions](https://github.com/i-am-cie/qa-assertions) | 数值区间/近似相等、文本正则与长度、集合子集/相等/去重、字典键与类型断言，批量检查汇总 |
+| 配置校验 | [qa-config-check](https://github.com/i-am-cie/qa-config-check) | 字段 schema（必填/类型/枚举/边界/非空/默认），整份配置问题清单收集，环境变量类型解析，Markdown 报告 |
 | 测试报告 | [qa-report-parser](https://github.com/i-am-cie/qa-report-parser) | 解析 JUnit/pytest XML，统计通过率与失败用例，合并多份报告并输出 Markdown |
 
 ### 🤖 其他本地 AI 项目
