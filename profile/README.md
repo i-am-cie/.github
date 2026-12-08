@@ -46,10 +46,11 @@
 
 ### 🧱 确定性测试辅助库（纯 Python 标准库，离线可复现）
 
-不依赖大模型，给上面的 AI 工具链补确定性数据、覆盖分析、缺陷台账、断言校验、配置校验与报告环节：
+不依赖大模型，给上面的 AI 工具链补确定性用例台账、数据准备、覆盖分析、缺陷台账、断言校验、配置校验与报告环节：
 
 | 环节 | 项目 | 说明 |
 | --- | --- | --- |
+| 用例台账 | [qa-case-manager](https://github.com/i-am-cie/qa-case-manager) | 用例登记与编号，优先级 P0–P3，生命周期状态，标签/模块/负责人/标题组合过滤，优先级排序，重复标题检测，汇总计数，Markdown/CSV 导出 |
 | 测试数据 | [qa-data-factory](https://github.com/i-am-cie/qa-data-factory) | 手机号/邮箱/身份证/日期校验，种子可复现生成，边界值分析与脱敏 |
 | 覆盖分析 | [qa-coverage-matrix](https://github.com/i-am-cie/qa-coverage-matrix) | 需求-用例覆盖矩阵，识别未覆盖需求、孤立用例与重复用例 |
 | 缺陷台账 | [qa-bug-tracker](https://github.com/i-am-cie/qa-bug-tracker) | 缺陷记录与状态机流转，重复缺陷识别，按状态/级别/负责人聚合，输出 Markdown 报告 |
